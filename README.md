@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Shammah Susan 👋
 
-<!--
-**shammahsusan/shammahsusan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics and Communication Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm an ECE student passionate about Python programming, software development, and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+- Python
+- C Programming
+- HTML & CSS
+- Internet of Things (IoT)
+- Git & GitHub
+
+## 🚀 Projects
+
+### 1. Virtual Personal Assistant for Windows using Python
+- Developed a virtual assistant using Python.
+- Designed to simplify everyday computer tasks and improve productivity.
+
+### 2. Solar Energy Monitoring System using IoT
+- Developed an IoT-based solar energy monitoring system.
+
+## 🎓 Education
+Bachelor of Engineering (B.E.)
+Electronics and Communication Engineering
+
+## 🌱 Currently Learning
+- Python Development
+- Software Engineering
+- Git and GitHub
+
+## 📫 Connect with Me
+- GitHub: [My GitHub Profile](https://github.com/YOUR-USERNAME)
