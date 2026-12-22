@@ -1,0 +1,19 @@
+# Sophia requirements. Installed automatically by setup.bat.
+# Windows 10 or 11 with Python 3.10 or newer.
+
+# Core
+python-dotenv>=1.0
+requests>=2.31
+numpy>=1.26
+
+# Voice output and input
+pyttsx3>=2.90
+SpeechRecognition>=3.10
+sounddevice>=0.4.6
+
+# Features (each one only disables its own command if missing)
+wikipedia>=1.4
+pyjokes>=0.6
+psutil>=5.9
+pywhatkit>=5.4
+pyautogui>=0.9.54
